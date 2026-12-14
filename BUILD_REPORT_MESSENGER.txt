@@ -1,0 +1,15 @@
+Architect System v30.1 Messenger Supremacy update
+
+Implemented:
+- Five Messenger paths: Divine, Primordial, Abyssal, Celestial, Eternal.
+- Five exclusive combat abilities per path.
+- Messenger-only path selection and skill access, with Creator override.
+- Battle-only Ascension and Domain techniques; Domain requires Ascension.
+- Evolution unlock after both stages.
+- Persistent power scaling for Messenger title, Ascension, Domain, Evolution.
+- Dedicated menu command section and per-path skill sections.
+- Status, power, roster, skills, path selection and announcement commands.
+
+Validation: npm test passed (syntax checks, game tests, Messenger-specific tests, AI fallback tests).
+The original public/menu.jpg artwork was preserved byte-for-byte.
+Live WhatsApp/Render deployment and live external AI provider calls were not performed.

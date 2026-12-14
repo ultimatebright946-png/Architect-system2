@@ -1,0 +1,20 @@
+THE ARCHITECT SYSTEM — AI PROVIDER FALLBACK UPDATE
+
+Provider order:
+1. OpenRouter
+2. OpenAI
+3. Groq
+4. Google Gemini
+
+The bot tries each configured provider in order. On timeout, rate limit, unavailable
+model, HTTP error or empty response, it proceeds to the next configured provider.
+
+Automatic conversation:
+- Direct messages: responds automatically when AI_AUTO_REPLY=true.
+- Groups: responds when the bot is mentioned and AI_GROUP_MENTIONS=true.
+- Explicit command: .ai your message
+- AI_ENABLED=false disables all AI responses.
+
+Configure keys in .env using .env.example or BOT_AI_ENV.txt.
+No real API keys are included in this package.
+Tests: npm test — passed, including AI fallback tests.

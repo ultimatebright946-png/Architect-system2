@@ -1,0 +1,22 @@
+{
+  "name": "architect-system",
+  "version": "30.2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/index.js",
+    "check": "node --check src/index.js && node --check src/storage.js && node --check src/bot.js && node --check src/ai.js && node --check src/game.js && node --check src/systems.js && node --check src/pathways.js && node --check src/web.js && node --check src/more.js && node --check src/extra.js && node --check src/extra2.js && node --check src/extra3.js && node --check src/lore.js && node --check src/powers.js && node --check src/combat.js && node --check src/authority.js && node --check src/powercmds.js && node --check src/menu.js && node --check src/cards.js && node --check src/style.js && node --check src/pairing.js && node --check src/wa.js && node --check src/play.js && node --check src/moves.js && node --check src/pvp.js && node --check src/extra4.js",
+    "test": "npm run check && node test.js && node ai.test.js && node --import ./test/register.mjs test/powers.test.js && node --import ./test/register.mjs test/style.test.js && node test/pairing.test.js && node test/pvp.test.js && node --import ./test/register.mjs test/bot.test.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "7.2.1",
+    "express": "^4.21.2",
+    "pg": "^8.13.1",
+    "pino": "^9.6.0",
+    "qrcode": "^1.5.4",
+    "sharp": "^0.35.6"
+  }
+}

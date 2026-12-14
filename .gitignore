@@ -1,0 +1,6 @@
+.env
+node_modules/
+auth/
+data/db.json
+.env.*
+!.env.example

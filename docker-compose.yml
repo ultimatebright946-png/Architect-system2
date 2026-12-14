@@ -1,0 +1,8 @@
+services:
+  bot:
+    build: .
+    env_file: .env
+    ports: ["3000:3000"]
+    volumes: ["auth:/app/auth","store:/app/store"]
+    restart: unless-stopped
+volumes: {auth: , store: }

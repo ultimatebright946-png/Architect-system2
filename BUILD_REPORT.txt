@@ -1,0 +1,48 @@
+THE ARCHITECT SYSTEM — v30.0.0 BUILD REPORT
+Byroxia Technology
+
+DELIVERABLE
+- Existing project upgraded in place; not rebuilt from scratch.
+- Responsive website and dashboard flows.
+- Combination-driven skill generation and role-exclusive Monarch/Ruler/Harbinger trees.
+- 70 pathway progression with independent XP/levels, pathway-specific passive effects and visual sigils.
+- Combat modifiers, critical chance, burn/poison effects, healing and equipment/card passives.
+- 115 card definitions with rarity, description, passive ability, acquisition guidance, duplicate shards and upgrade levels.
+- OTP security improvements, PostgreSQL-backed WhatsApp auth adapter, legacy `state` table migration.
+- Manual owner payment submission, approval/rejection and audit history.
+- BTG credits/debits and transaction-history improvements.
+
+PRESERVATION
+- 310 race catalogue entries retained.
+- 115 card image files retained.
+- 115 card manifest entries retained.
+
+TESTS RUN
+- `npm test` — PASS.
+- JavaScript syntax checks — PASS.
+- Inline website JavaScript syntax check — PASS.
+- 70 pathway structure/progression tests — PASS.
+- 500-level cap and rank threshold tests — PASS.
+- Hybrid and role-exclusive skill tests — PASS.
+- Combat status/modifier tests — PASS.
+- BTG debit/credit guard tests — PASS.
+- Card metadata, duplicate shard and upgrade tests — PASS.
+
+NOT RUN / NOT CLAIMED
+- `npm install` timed out in this execution environment. The runtime dependencies were therefore not installed here.
+- Live Express HTTP integration tests, real PostgreSQL tests, Baileys login/restart tests and Render deployment tests were not run.
+- The custom PostgreSQL Baileys auth adapter must be verified against the exact installed Baileys 6.7.x dependency before production deployment.
+
+REMAINING MASTER-DIRECTIVE SCOPE
+- Fully normalized, transactional SQL wallet ledger for every economy operation.
+- Live Moniepoint transaction-feed integration; current owner payment verification is manual.
+- Full team/boss/raid/dungeon combat overhaul and balancing.
+- Full marketplace and every dedicated website page.
+- Complete browser/accessibility/end-to-end testing.
+
+DEPLOYMENT
+- Set `DATABASE_URL` for durable state, WhatsApp auth, payments and audit records on ephemeral Render hosting.
+- Set `OWNERS` to up to two authorised WhatsApp phone numbers.
+- Set a long random `QR_KEY`.
+- Set `BTG_NGN_RATE` if the default ₦18 per BTG is not correct.
+- Never upload `.env`, auth keys, OTPs or database credentials.

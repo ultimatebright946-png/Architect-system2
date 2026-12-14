@@ -1,0 +1,807 @@
+[
+  {
+    "card_id": "card_001",
+    "name": "Shadow Monarch",
+    "file": "card_001_shadow_monarch.jpg",
+    "source_artwork": "69553.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_002",
+    "name": "The Architect",
+    "file": "card_002_the_architect.jpg",
+    "source_artwork": "69550.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_003",
+    "name": "Frost Monarch",
+    "file": "card_003_frost_monarch.jpg",
+    "source_artwork": "69544.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_004",
+    "name": "Beast Monarch",
+    "file": "card_004_beast_monarch.jpg",
+    "source_artwork": "69559.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_005",
+    "name": "Plague Monarch",
+    "file": "card_005_plague_monarch.jpg",
+    "source_artwork": "69552.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_006",
+    "name": "Flame Monarch",
+    "file": "card_006_flame_monarch.jpg",
+    "source_artwork": "69550.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_007",
+    "name": "Iron Monarch",
+    "file": "card_007_iron_monarch.jpg",
+    "source_artwork": "69543.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_008",
+    "name": "Dragon Emperor",
+    "file": "card_008_dragon_emperor.jpg",
+    "source_artwork": "69554.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_009",
+    "name": "Void Sovereign",
+    "file": "card_009_void_sovereign.jpg",
+    "source_artwork": "69552.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_010",
+    "name": "Dawn Ruler",
+    "file": "card_010_dawn_ruler.jpg",
+    "source_artwork": "69545.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_011",
+    "name": "Phantom Knight",
+    "file": "card_011_phantom_knight.jpg",
+    "source_artwork": "69542.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_012",
+    "name": "Crimson Hunter",
+    "file": "card_012_crimson_hunter.jpg",
+    "source_artwork": "69554.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_013",
+    "name": "Abyss Walker",
+    "file": "card_013_abyss_walker.jpg",
+    "source_artwork": "69551.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_014",
+    "name": "Storm Herald",
+    "file": "card_014_storm_herald.jpg",
+    "source_artwork": "69544.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_015",
+    "name": "Moonblade",
+    "file": "card_015_moonblade.jpg",
+    "source_artwork": "69542.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_016",
+    "name": "Rune Guardian",
+    "file": "card_016_rune_guardian.jpg",
+    "source_artwork": "69553.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_017",
+    "name": "Celestial Archer",
+    "file": "card_017_celestial_archer.jpg",
+    "source_artwork": "69550.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_018",
+    "name": "Demon Vanguard",
+    "file": "card_018_demon_vanguard.jpg",
+    "source_artwork": "69544.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_019",
+    "name": "Ancient Dragon",
+    "file": "card_019_ancient_dragon.jpg",
+    "source_artwork": "69559.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_020",
+    "name": "Starforged Titan",
+    "file": "card_020_starforged_titan.jpg",
+    "source_artwork": "69552.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_021",
+    "name": "Night Reaper",
+    "file": "card_021_night_reaper.jpg",
+    "source_artwork": "69550.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_022",
+    "name": "Azure Sentinel",
+    "file": "card_022_azure_sentinel.jpg",
+    "source_artwork": "69543.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_023",
+    "name": "Blood Moon Knight",
+    "file": "card_023_blood_moon_knight.jpg",
+    "source_artwork": "69554.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_024",
+    "name": "Eclipse Mage",
+    "file": "card_024_eclipse_mage.jpg",
+    "source_artwork": "69552.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_025",
+    "name": "Thunder Warden",
+    "file": "card_025_thunder_warden.jpg",
+    "source_artwork": "69545.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_026",
+    "name": "Glacier Queen",
+    "file": "card_026_glacier_queen.jpg",
+    "source_artwork": "69542.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_027",
+    "name": "Ember Lord",
+    "file": "card_027_ember_lord.jpg",
+    "source_artwork": "69554.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_028",
+    "name": "Spirit Weaver",
+    "file": "card_028_spirit_weaver.jpg",
+    "source_artwork": "69551.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_029",
+    "name": "Grave Oracle",
+    "file": "card_029_grave_oracle.jpg",
+    "source_artwork": "69544.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_030",
+    "name": "Lightbringer",
+    "file": "card_030_lightbringer.jpg",
+    "source_artwork": "69542.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_031",
+    "name": "Gatebreaker",
+    "file": "card_031_gatebreaker.jpg",
+    "source_artwork": "69553.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_032",
+    "name": "Dungeon King",
+    "file": "card_032_dungeon_king.jpg",
+    "source_artwork": "69550.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_033",
+    "name": "Aether Knight",
+    "file": "card_033_aether_knight.jpg",
+    "source_artwork": "69544.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_034",
+    "name": "Soul Binder",
+    "file": "card_034_soul_binder.jpg",
+    "source_artwork": "69559.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_035",
+    "name": "Crystal Sage",
+    "file": "card_035_crystal_sage.jpg",
+    "source_artwork": "69552.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_036",
+    "name": "Wildfang Alpha",
+    "file": "card_036_wildfang_alpha.jpg",
+    "source_artwork": "69550.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_037",
+    "name": "Obsidian Golem",
+    "file": "card_037_obsidian_golem.jpg",
+    "source_artwork": "69543.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_038",
+    "name": "Seraph Captain",
+    "file": "card_038_seraph_captain.jpg",
+    "source_artwork": "69554.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_039",
+    "name": "Void Stalker",
+    "file": "card_039_void_stalker.jpg",
+    "source_artwork": "69552.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_040",
+    "name": "Tempest Rider",
+    "file": "card_040_tempest_rider.jpg",
+    "source_artwork": "69545.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_041",
+    "name": "Sunfire Paladin",
+    "file": "card_041_sunfire_paladin.jpg",
+    "source_artwork": "69542.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_042",
+    "name": "Mist Assassin",
+    "file": "card_042_mist_assassin.jpg",
+    "source_artwork": "69554.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_043",
+    "name": "Arcane Scholar",
+    "file": "card_043_arcane_scholar.jpg",
+    "source_artwork": "69551.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_044",
+    "name": "Dread Beast",
+    "file": "card_044_dread_beast.jpg",
+    "source_artwork": "69544.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_045",
+    "name": "Silver Valkyrie",
+    "file": "card_045_silver_valkyrie.jpg",
+    "source_artwork": "69542.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_046",
+    "name": "World Tree Keeper",
+    "file": "card_046_world_tree_keeper.jpg",
+    "source_artwork": "69553.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_047",
+    "name": "Rift Hunter",
+    "file": "card_047_rift_hunter.jpg",
+    "source_artwork": "69550.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_048",
+    "name": "Ashen Phoenix",
+    "file": "card_048_ashen_phoenix.jpg",
+    "source_artwork": "69544.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_049",
+    "name": "Tidecaller",
+    "file": "card_049_tidecaller.jpg",
+    "source_artwork": "69559.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_050",
+    "name": "Stone Colossus",
+    "file": "card_050_stone_colossus.jpg",
+    "source_artwork": "69552.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_051",
+    "name": "Runeborn Prince",
+    "file": "card_051_runeborn_prince.jpg",
+    "source_artwork": "69550.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_052",
+    "name": "Nightmare Warden",
+    "file": "card_052_nightmare_warden.jpg",
+    "source_artwork": "69543.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_053",
+    "name": "Primal Saiyan",
+    "file": "card_053_primal_saiyan.jpg",
+    "source_artwork": "69554.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_054",
+    "name": "Namekian Elder",
+    "file": "card_054_namekian_elder.jpg",
+    "source_artwork": "69552.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_055",
+    "name": "Viltrumite Champion",
+    "file": "card_055_viltrumite_champion.jpg",
+    "source_artwork": "69545.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_056",
+    "name": "Kryptonian Sentinel",
+    "file": "card_056_kryptonian_sentinel.jpg",
+    "source_artwork": "69542.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_057",
+    "name": "Asgardian Stormborn",
+    "file": "card_057_asgardian_stormborn.jpg",
+    "source_artwork": "69554.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_058",
+    "name": "Martian Mindweaver",
+    "file": "card_058_martian_mindweaver.jpg",
+    "source_artwork": "69551.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_059",
+    "name": "Dragonkin Elder",
+    "file": "card_059_dragonkin_elder.jpg",
+    "source_artwork": "69544.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_060",
+    "name": "Celestial Dawn",
+    "file": "card_060_celestial_dawn.jpg",
+    "source_artwork": "69542.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_061",
+    "name": "Fallen Seraph",
+    "file": "card_061_fallen_seraph.jpg",
+    "source_artwork": "69553.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_062",
+    "name": "Infernal Duke",
+    "file": "card_062_infernal_duke.jpg",
+    "source_artwork": "69550.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_063",
+    "name": "Frostbound Giant",
+    "file": "card_063_frostbound_giant.jpg",
+    "source_artwork": "69544.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_064",
+    "name": "Abyssal Leviathan",
+    "file": "card_064_abyssal_leviathan.jpg",
+    "source_artwork": "69559.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_065",
+    "name": "Thunder Roc",
+    "file": "card_065_thunder_roc.jpg",
+    "source_artwork": "69552.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_066",
+    "name": "Umbral Fox",
+    "file": "card_066_umbral_fox.jpg",
+    "source_artwork": "69550.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_067",
+    "name": "Moonlit Kitsune",
+    "file": "card_067_moonlit_kitsune.jpg",
+    "source_artwork": "69543.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_068",
+    "name": "Elder Treant",
+    "file": "card_068_elder_treant.jpg",
+    "source_artwork": "69554.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_069",
+    "name": "Crystal Naga",
+    "file": "card_069_crystal_naga.jpg",
+    "source_artwork": "69552.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_070",
+    "name": "Dune Wyrm",
+    "file": "card_070_dune_wyrm.jpg",
+    "source_artwork": "69545.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_071",
+    "name": "Clockwork Guardian",
+    "file": "card_071_clockwork_guardian.jpg",
+    "source_artwork": "69542.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_072",
+    "name": "Deepforge King",
+    "file": "card_072_deepforge_king.jpg",
+    "source_artwork": "69554.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_073",
+    "name": "High Elf Oracle",
+    "file": "card_073_high_elf_oracle.jpg",
+    "source_artwork": "69551.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_074",
+    "name": "Ironjaw Chieftain",
+    "file": "card_074_ironjaw_chieftain.jpg",
+    "source_artwork": "69544.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_075",
+    "name": "Starborn Human",
+    "file": "card_075_starborn_human.jpg",
+    "source_artwork": "69542.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_076",
+    "name": "Dreamwalker",
+    "file": "card_076_dreamwalker.jpg",
+    "source_artwork": "69553.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_077",
+    "name": "Mirror Shifter",
+    "file": "card_077_mirror_shifter.jpg",
+    "source_artwork": "69550.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_078",
+    "name": "Pulsar Knight",
+    "file": "card_078_pulsar_knight.jpg",
+    "source_artwork": "69544.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_079",
+    "name": "Cometborn Scout",
+    "file": "card_079_cometborn_scout.jpg",
+    "source_artwork": "69559.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_080",
+    "name": "Nebula Seer",
+    "file": "card_080_nebula_seer.jpg",
+    "source_artwork": "69552.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_081",
+    "name": "Riftblade",
+    "file": "card_081_riftblade.jpg",
+    "source_artwork": "69550.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_082",
+    "name": "Soul Lantern",
+    "file": "card_082_soul_lantern.jpg",
+    "source_artwork": "69543.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_083",
+    "name": "Phantom Crown",
+    "file": "card_083_phantom_crown.jpg",
+    "source_artwork": "69554.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_084",
+    "name": "Ancient Grimoire",
+    "file": "card_084_ancient_grimoire.jpg",
+    "source_artwork": "69552.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_085",
+    "name": "Monarch Sigil",
+    "file": "card_085_monarch_sigil.jpg",
+    "source_artwork": "69545.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_086",
+    "name": "Ruler's Crest",
+    "file": "card_086_rulers_crest.jpg",
+    "source_artwork": "69542.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_087",
+    "name": "Gate Core",
+    "file": "card_087_gate_core.jpg",
+    "source_artwork": "69554.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_088",
+    "name": "Mana Crystal",
+    "file": "card_088_mana_crystal.jpg",
+    "source_artwork": "69551.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_089",
+    "name": "Shadow Essence",
+    "file": "card_089_shadow_essence.jpg",
+    "source_artwork": "69544.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_090",
+    "name": "Dragon Heart",
+    "file": "card_090_dragon_heart.jpg",
+    "source_artwork": "69542.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_091",
+    "name": "Phoenix Feather",
+    "file": "card_091_phoenix_feather.jpg",
+    "source_artwork": "69553.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_092",
+    "name": "Void Relic",
+    "file": "card_092_void_relic.jpg",
+    "source_artwork": "69550.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_093",
+    "name": "Frost Sigil",
+    "file": "card_093_frost_sigil.jpg",
+    "source_artwork": "69544.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_094",
+    "name": "Storm Shard",
+    "file": "card_094_storm_shard.jpg",
+    "source_artwork": "69559.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_095",
+    "name": "Celestial Compass",
+    "file": "card_095_celestial_compass.jpg",
+    "source_artwork": "69552.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_096",
+    "name": "Obsidian Crown",
+    "file": "card_096_obsidian_crown.jpg",
+    "source_artwork": "69550.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_097",
+    "name": "Aether Key",
+    "file": "card_097_aether_key.jpg",
+    "source_artwork": "69543.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_098",
+    "name": "World Rune",
+    "file": "card_098_world_rune.jpg",
+    "source_artwork": "69554.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_099",
+    "name": "Eclipse Stone",
+    "file": "card_099_eclipse_stone.jpg",
+    "source_artwork": "69552.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_100",
+    "name": "Hunter's Oath",
+    "file": "card_100_hunters_oath.jpg",
+    "source_artwork": "69545.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_101",
+    "name": "Guild Banner",
+    "file": "card_101_guild_banner.jpg",
+    "source_artwork": "69542.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_102",
+    "name": "Dungeon Map",
+    "file": "card_102_dungeon_map.jpg",
+    "source_artwork": "69554.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_103",
+    "name": "Beast Contract",
+    "file": "card_103_beast_contract.jpg",
+    "source_artwork": "69551.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_104",
+    "name": "Royal Seal",
+    "file": "card_104_royal_seal.jpg",
+    "source_artwork": "69544.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_105",
+    "name": "Astral Lens",
+    "file": "card_105_astral_lens.jpg",
+    "source_artwork": "69542.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_106",
+    "name": "Primal Totem",
+    "file": "card_106_primal_totem.jpg",
+    "source_artwork": "69553.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_107",
+    "name": "Seraph Wing",
+    "file": "card_107_seraph_wing.jpg",
+    "source_artwork": "69550.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_108",
+    "name": "Demon Brand",
+    "file": "card_108_demon_brand.jpg",
+    "source_artwork": "69544.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_109",
+    "name": "Titan Hammer",
+    "file": "card_109_titan_hammer.jpg",
+    "source_artwork": "69559.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_110",
+    "name": "Nightfall Cloak",
+    "file": "card_110_nightfall_cloak.jpg",
+    "source_artwork": "69552.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_111",
+    "name": "Origin Fragment",
+    "file": "card_111_origin_fragment.jpg",
+    "source_artwork": "69550.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_112",
+    "name": "First Architect",
+    "file": "card_112_first_architect.jpg",
+    "source_artwork": "69543.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_113",
+    "name": "Eternal Monarch",
+    "file": "card_113_eternal_monarch.jpg",
+    "source_artwork": "69554.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_114",
+    "name": "Abyss Gatekeeper",
+    "file": "card_114_abyss_gatekeeper.jpg",
+    "source_artwork": "69552.jpg",
+    "dimensions": "512x768"
+  },
+  {
+    "card_id": "card_115",
+    "name": "Origin Sovereign",
+    "file": "card_115_origin_sovereign.jpg",
+    "source_artwork": "69545.jpg",
+    "dimensions": "512x768"
+  }
+]

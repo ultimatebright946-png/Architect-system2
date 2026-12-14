@@ -1,0 +1,60 @@
+# ============================================================
+# THE ARCHITECT SYSTEM — BOT ENVIRONMENT
+# Copy this file to .env and add your own secret values.
+# Never commit .env or share real API keys publicly.
+# ============================================================
+
+# OWNER ACCESS — digits only, country code included; max 2 numbers.
+OWNERS=
+
+# WHATSAPP / BOT
+PORT=3000
+QR_KEY=replace-with-a-long-random-secret
+BONUS_GC=
+PAYMENT_DETAILS=
+
+# DATABASE
+# Recommended for Render: PostgreSQL connection string.
+# Leave blank only for local testing; Render filesystem is ephemeral.
+DATABASE_URL=
+PGSSL=
+
+# BTG ECONOMY
+BTG_NGN_RATE=18
+
+# ============================================================
+# AI CHAT — PROVIDER FALLBACK ORDER
+# OpenRouter -> OpenAI -> Groq -> Gemini
+# Add one or more keys. If a provider errors, the next configured
+# provider is tried automatically. No key is required for unused providers.
+# ============================================================
+
+AI_ENABLED=true
+AI_AUTO_REPLY=true
+AI_GROUP_MENTIONS=true
+AI_TIMEOUT_MS=18000
+AI_MAX_TOKENS=350
+
+# 1) OpenRouter
+OPENROUTER_API_KEY=
+OPENROUTER_MODEL=openai/gpt-4o-mini
+OPENROUTER_BASE_URL=https://openrouter.ai/api/v1/chat/completions
+OPENROUTER_SITE_URL=
+OPENROUTER_APP_NAME=The Architect System
+
+# 2) OpenAI
+OPENAI_API_KEY=
+OPENAI_MODEL=gpt-4o-mini
+OPENAI_BASE_URL=https://api.openai.com/v1/chat/completions
+
+# 3) Groq
+GROQ_API_KEY=
+GROQ_MODEL=llama-3.3-70b-versatile
+GROQ_BASE_URL=https://api.groq.com/openai/v1/chat/completions
+
+# 4) Google Gemini
+GEMINI_API_KEY=
+GEMINI_MODEL=gemini-2.0-flash
+GEMINI_BASE_URL=https://generativelanguage.googleapis.com/v1beta
+BOT_VERSION=30.1.0
+BOT_MODE=PUBLIC
